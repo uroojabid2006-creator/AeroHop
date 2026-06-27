@@ -1,32 +1,15 @@
-```markdown
-# 🕹️ AeroHop
 
-<p align="center">
-  <strong>A console-based endless arcade game developed in C.</strong><br>
-  Navigate through moving obstacles, achieve the highest score, and explore core Programming Fundamentals concepts.
-</p>
+ 🕹️ AeroHop
 
-<p align="center">
+ 📖 About
 
-![C](https://img.shields.io/badge/Language-C-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Console-green.svg)
-![Compiler](https://img.shields.io/badge/Compiler-GCC%20%7C%20Dev--C++%20%7C%20CodeBlocks-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Status](https://img.shields.io/badge/Status-Completed-success.svg)
-
-</p>
-
----
-
-## 📖 About
-
-**AeroHop** is a console-based endless arcade game created in **C** as a Programming Fundamentals project. The player controls a bird that hops through moving obstacles while avoiding collisions and aiming for the highest possible score.
+AeroHop is a console-based endless arcade game created in **C** as a Programming Fundamentals project. The player controls a bird that hops through moving obstacles while avoiding collisions and aiming for the highest possible score.
 
 The project demonstrates a wide range of fundamental C programming concepts, including data structures, pointers, dynamic memory allocation, recursion, file handling, arrays, loops, decision making, and bitwise operations in an interactive game.
 
 ---
 
-## ✨ Features
+✨ Features
 
 - 🎮 Endless arcade gameplay
 - 🐦 Bird movement with keyboard controls
@@ -40,7 +23,7 @@ The project demonstrates a wide range of fundamental C programming concepts, inc
 
 ---
 
-## 🛠️ Technologies Used
+🛠️ Technologies Used
 
 - C Programming Language
 - Standard C Libraries
@@ -55,7 +38,7 @@ The project demonstrates a wide range of fundamental C programming concepts, inc
 
 ---
 
-## 📚 Programming Concepts Demonstrated
+ 📚 Programming Concepts Demonstrated
 
 This project covers the following Programming Fundamentals topics:
 
@@ -75,8 +58,7 @@ This project covers the following Programming Fundamentals topics:
 - ✅ File Input/Output
 
 ---
-
-## 🎮 Controls
+ 🎮 Controls
 
 | Key | Action |
 |-----|--------|
@@ -101,13 +83,7 @@ AeroHop/
 
 ---
 
-## 🚀 How to Run
-
-### Clone the repository
-
-```bash
-git clone https://github.com/your-username/AeroHop.git
-````
+ 🚀 How to Run
 
 ### Open the project
 
