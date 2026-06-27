@@ -3,7 +3,7 @@
 
  📖 About
 
-AeroHop is a console-based endless arcade game created in **C** as a Programming Fundamentals project. The player controls a bird that hops through moving obstacles while avoiding collisions and aiming for the highest possible score.
+AeroHop is a console-based endless arcade game created in **C** as a Programming Fundamentals project. The player controls an object that hops through moving obstacles while avoiding collisions and aiming for the highest possible score.
 
 The project demonstrates a wide range of fundamental C programming concepts, including data structures, pointers, dynamic memory allocation, recursion, file handling, arrays, loops, decision making, and bitwise operations in an interactive game.
 
